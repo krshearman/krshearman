@@ -27,22 +27,20 @@ Originally educated in the humanities, I taught EFL abroad for many years 🌏. 
       Earned January 31, 2026<br>
       <a href="./certs/GitHubAdvancedSecurity.pdf">Certificate (PDF)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="./badges/github-administration.svg" alt="GitHub Administration badge" width="100" height="100"><br>
       <strong>GitHub Administration</strong><br>
       Earned June 16, 2025<br>
       <a href="./certs/GitHubAdministration.pdf">Certificate (PDF)</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="./badges/github-actions.svg" alt="GitHub Actions badge" width="100" height="100"><br>
       <strong>GitHub Actions</strong><br>
       Earned February 5, 2025<br>
       <a href="./certs/GitHubActions.pdf">Certificate (PDF)</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="./badges/github-copilot.svg" alt="GitHub Copilot badge" width="100" height="100"><br>
       <strong>GitHub Copilot</strong><br>
